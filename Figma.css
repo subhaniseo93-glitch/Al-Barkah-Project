@@ -1,0 +1,29 @@
+body{
+ margin: 0;
+}
+section.hero{
+   background-image: url("Mask-group.png.png");
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center;
+   height: 100vh;
+   width: 100%;
+    
+}
+div.center{
+  
+   height: 100%;               /* Gives the div full height so it can center vertically */
+  display: flex;
+  justify-content: center;    /* Vertical center (when direction is column) */
+  align-items: center;        /* Horizontal center (when direction is column) */
+  flex-direction: column;     /* Stacks h1 on top of p */     
+  text-align: center;         /* Centers multi-line paragraph text */
+  
+
+}
+h1.one{
+     color: white; font-family: 'Poppins', sans-serif; font-size: 60px; font-style: bold;font-weight: 700;                 
+}
+p.one{
+     color: white; font-family: 'Poppins', sans-serif; font-size: 18px;font-weight: 300; max-width: 500px;
+}
