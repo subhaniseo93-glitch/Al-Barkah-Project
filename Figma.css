@@ -5,6 +5,7 @@ section.hero{
    background-image: url("home-bg.png");
    background-repeat: no-repeat;
    background-size: cover;
+   position: relative;
    background-position: center;
    height: 100vh;
    width: 100%;
@@ -39,11 +40,13 @@ ul{
   list-style-type: none;
   background-color:#F2EEE6;
   /* margin: 84px 166px 0px ; */
-  left: 15%;
+  /* left: 15%; */
   top: 10%;
   width: 1117px;
   height: 78px;
   position: absolute;
+  left: 50%; transform:
+   translateX(-50%);
   border-radius: 70px;
   display: flex; 
   align-items: center;
@@ -55,7 +58,7 @@ ul li{
 }
 ul li a{
   display: block;
-  color: black;
+  color: #302A25;
   text-align: center;
   font-family: 'Poppins', sans-serif;
   font-weight: 600;
