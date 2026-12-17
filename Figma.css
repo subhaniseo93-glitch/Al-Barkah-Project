@@ -40,13 +40,12 @@ ul{
   list-style-type: none;
   background-color:#F2EEE6;
   /* margin: 84px 166px 0px ; */
-  /* left: 15%; */
   top: 10%;
   width: 1117px;
   height: 78px;
   position: absolute;
-  left: 50%; transform:
-   translateX(-50%);
+  left: 50%;
+  transform:translateX(-50%);
   border-radius: 70px;
   display: flex; 
   align-items: center;
@@ -82,5 +81,77 @@ ul li img.cart{
   font-weight: 700;
   font-size: 40px;
   text-align: center;
-  
+  color : #302A25
  }
+div.first-row{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; /* Adjust the gap between images as needed */
+}
+.honey{
+  border-radius: 20px;
+}
+.honey-container{
+
+position: relative;
+
+}
+.honey-container span{
+position: absolute;
+bottom: 7%;
+left: 36%;
+background-color: #FFFFFF;
+padding: 10px;
+border-radius: 20px;
+font-family: 'Poppins', sans-serif;
+font-weight: 600;
+font-size: 14px;
+}
+.product-info {
+  display: flex;
+  justify-content: space-between;
+}
+.price{
+display: flex;
+flex-direction: column;
+
+}
+.product-info p{
+  font-family:  'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #302A25;
+}
+.new-price{
+  font-family:  'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  color: #302A25;
+}
+.was-price{
+  font-family:  'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 13.2px;
+  color: #302A25;
+  opacity: 35%;
+  text-decoration: line-through;
+}
+@media screen and (max-width:768px){
+  .hero{display: none;}
+  
+}
+@media screen and (max-width:768px){
+  .first-row{flex-direction: column;}
+}
+.mobile-header{
+  display: none;
+}
+@media screen and (max-width:768px){
+  .mobile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+  }
+}
