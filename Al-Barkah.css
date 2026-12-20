@@ -174,7 +174,9 @@ div.second-row{
  .line{
   background-color: #000000;
   border-radius: 60px;
-  width: 400px;
+   width: 100%;         
+   max-width: 340px;
+  
   height: 30px;
   display: flex;
   align-items: center;
@@ -190,6 +192,7 @@ div.second-row{
   color: #FFFFFF;
  }
  h2.heading{
+  margin-top: 20px;
    font-family: 'Poppins', sans-serif ;
   font-size: 40px;
   font-weight: 700;
@@ -199,17 +202,18 @@ div.second-row{
   color: #000000;
  }
  .header-p p{
-   font-family: 'Poppins', sans-serif ;
+  
+  font-family: 'Poppins', sans-serif ;
   font-size: 18px;
-  font-weight: 300;
-  line-height: 100%;
-  letter-spacing: 0;
+  font-weight: 400;
+  line-height: 30px;
+  
   color:#000000;
   max-width: 520px;
  }
  .bee-img{
-  height: 390px;
-  width: 581px;
+  width: 100%;
+    height: auto;
   border-radius: 40px;
  }
 div.third-row{
@@ -262,7 +266,7 @@ line-height: 50%;
 font-family: 'Poppins', sans-serif;
 font-weight: 300;
 font-size: 16px;
-line-height: 100%;
+ line-height: 25px;
 max-width: 720px;
 color: #FFFFFF;
 letter-spacing: 0;
@@ -289,6 +293,7 @@ p.try{
   .second-row{
     flex-direction: column;
     width: 100%; 
+    padding: 0 16px; 
     box-sizing: border-box;
   }
 }
@@ -296,3 +301,143 @@ p.try{
   div.third-row{display: none;}
   
 }
+footer {
+  background-color: #F2EEE6;
+  margin-top: 40px;
+  width: 100%;
+  /* padding: 20px 0; */
+   padding: 0;
+}
+.bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* width: 100%; */
+  align-items: stretch;
+}
+.sect {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 45px 0;
+  
+}
+.links{
+  display: flex;
+  flex-direction: column; 
+  gap: 24px;
+}
+.links a {
+  text-decoration: none;
+  color: #302A25;
+  font-family:  'Poppins', sans-serif;
+  letter-spacing:0% ;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 100%;
+}
+
+p.footer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 0;
+  margin: 0;  
+
+  font-family:  'Poppins', sans-serif;
+  color: #302A25;
+  letter-spacing:0% ;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+}
+.bless{
+  color: #979797;
+  font-family:  'Poppins', sans-serif;
+  letter-spacing:0% ;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 26px;
+  text-align: center;
+}
+.social-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.phone-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.phone-row p {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #302A25;
+  font-weight: 600;
+  font-size: 21px;
+  line-height: 100%;
+}
+.vertical-line {
+  border: none;
+  border-left: 1px solid #D5CFC4;
+  margin: 0;
+  align-self: stretch;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #D5CFC4;
+  margin: 0;
+  width: 100%;
+}
+
+.show-on-mobile {
+  display: none;
+}
+
+
+@media screen and (max-width: 768px) {
+  .hide-on-mobile {
+    display: none;
+  }
+
+  .show-on-mobile {
+    display: flex;
+  }
+
+  .sect {
+    padding: 20px 10px;
+  }
+
+  .sect img {
+    max-width: 140px;
+    margin: 0;
+  }
+
+  .bless {
+    font-size: 13px;
+    line-height: 18px;
+  }
+
+  .social-row {
+    margin-top: 14px;
+    margin-bottom: 0;
+  }
+
+  .mobile-phone {
+    justify-content: center;
+    margin: 12px 0;
+  }
+
+  .footer {
+    padding: 14px 0;
+  }
+}
+
+
+
+
