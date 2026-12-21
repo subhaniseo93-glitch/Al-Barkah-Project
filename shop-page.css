@@ -1,0 +1,265 @@
+body{
+ margin: 0;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;     
+}
+
+ul {
+  list-style-type: none;
+  background-color: #F2EEE6;
+  max-width: 1100px;
+  width: 100%;            
+  margin: 0;              
+  padding: 0 24px;
+  box-sizing: border-box;
+
+  border-radius: 70px;
+  display: flex;
+  align-items: center;    
+  justify-content: space-between;
+}
+
+ul li{
+  float: left;
+}
+ul li a{
+  display: block;
+  color: #302A25;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: none;
+  justify-content: center;
+  
+}
+ul li img.logo{
+  padding: 14px  ;
+}
+ul li img.cart{
+  padding: 14px ;
+  
+}
+.mobile-header{
+  display: none;
+}
+@media screen and (max-width:768px){
+  .mobile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px 20px;
+  }  
+}
+ h1{
+    margin-top: 60px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  text-align: center;
+  color : #302A25
+ }
+ div.first-row{
+    margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; 
+}
+.honey{
+  border-radius: 20px;
+}
+.honey-container{
+
+position: relative;
+
+}
+.honey-container span{
+position: absolute;
+bottom: 7%;
+left: 36%;
+background-color: #FFFFFF;
+padding: 10px;
+border-radius: 20px;
+font-family: 'Poppins', sans-serif;
+font-weight: 600;
+font-size: 14px;
+}
+.product-info {
+  display: flex;
+  justify-content: space-between;
+}
+.price{
+display: flex;
+flex-direction: column;
+
+}
+.product-info p{
+  font-family:  'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #302A25;
+}
+.new-price{
+  font-family:  'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  color: #302A25;
+}
+.was-price{
+  font-family:  'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 13.2px;
+  color: #302A25;
+  opacity: 35%;
+  text-decoration: line-through;
+}
+footer {
+  background-color: #F2EEE6;
+  margin-top: 200px;
+  width: 100%;
+  /* padding: 20px 0; */
+   padding: 0;
+}
+.bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* width: 100%; */
+  align-items: stretch;
+}
+.sect {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 45px 0;
+  
+}
+.links{
+  display: flex;
+  flex-direction: column; 
+  gap: 24px;
+}
+.links a {
+  text-decoration: none;
+  color: #302A25;
+  font-family:  'Poppins', sans-serif;
+  letter-spacing:0% ;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 100%;
+}
+
+p.footer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 0;
+  margin: 0;  
+
+  font-family:  'Poppins', sans-serif;
+  color: #302A25;
+  letter-spacing:0% ;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+}
+.bless{
+  color: #979797;
+  font-family:  'Poppins', sans-serif;
+  letter-spacing:0% ;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 26px;
+  text-align: center;
+}
+.social-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.phone-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.phone-row p {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #302A25;
+  font-weight: 600;
+  font-size: 21px;
+  line-height: 100%;
+}
+.vertical-line {
+  border: none;
+  border-left: 1px solid #D5CFC4;
+  margin: 0;
+  align-self: stretch;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #D5CFC4;
+  margin: 0;
+  width: 100%;
+}
+.show-on-mobile {
+  display: none;
+}
+@media screen and (max-width:768px){
+  nav.top-bar{display: none;}
+  
+}
+@media screen and (max-width:768px){
+  .first-row{
+    flex-direction: column;
+    width: 100%; 
+    box-sizing: border-box;
+  }
+}
+@media screen and (max-width: 768px) {
+  .hide-on-mobile {
+    display: none;
+  }
+
+  .show-on-mobile {
+    display: flex;
+  }
+
+  .sect {
+    padding: 20px 10px;
+  }
+
+  .sect img {
+    max-width: 140px;
+    margin: 0;
+  }
+
+  .bless {
+    font-size: 13px;
+    line-height: 18px;
+  }
+
+  .social-row {
+    margin-top: 14px;
+    margin-bottom: 0;
+  }
+
+  .mobile-phone {
+    justify-content: center;
+    margin: 12px 0;
+  }
+
+  .footer {
+    padding: 14px 0;
+  }
+}
