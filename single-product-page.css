@@ -42,7 +42,69 @@ ul li img.logo{
 ul li img.cart{
   padding: 14px ;
 }
+.mobile-header{
+  display: none;
+}
+@media screen and (max-width:768px){
+  .mobile-header {
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px 20px;
+  }  
+}
+@media screen and (max-width:768px){
+  nav.top-bar{display: none;}
+  
+}
 
+@media screen and (max-width: 768px) {
+  div.first-row {
+    flex-direction: column;
+    width: 100%;
+    padding: 0 16px;
+    box-sizing: border-box;
+  }
+
+  .card,
+  .honey-container,
+  .product-info {
+    width: 100%;
+  }
+
+  img.honey {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  div.info-imgs {
+    display: flex;
+    width: 100%;
+    gap: 8px;
+  }
+
+  div.info-imgs img {
+    flex: 1;
+    min-width: 0;
+    height: auto;
+    display: block;
+    box-sizing: border-box; 
+  }
+}
+
+@media screen and (max-width:768px){
+  div.description-row{
+   
+    flex-direction: column;
+    width: 100%; 
+    padding: 0 16px; 
+    box-sizing: border-box;
+  }
+}
 div.first-row{
   margin-top: 40px;
   display: flex;
@@ -223,7 +285,7 @@ p.prices{
   line-height: 100%;
   color:#FFFFFF;
 }
-img{
+.img-2{
   border-radius: 20px;
 }
 .img-1{
@@ -284,12 +346,14 @@ p.head{
 p.explains{
   color :#FFFFFF;
   font-family: 'Poppins', sans-serif;
-  font-weight: 300;
+  font-weight: 400;
   font-size: 18px;
   line-height: 32px;
   text-align: center;
   letter-spacing: 0;
-  padding: 0 250px;
+  /* padding: 0 250px; */
+  width: 100%;
+  max-width: 1117px;
   margin-top:5px ;
   margin-bottom: 40px;
 }
@@ -388,4 +452,41 @@ hr {
 }
 .show-on-mobile {
   display: none;
+}
+@media screen and (max-width: 768px) {
+  .hide-on-mobile {
+    display: none;
+  }
+
+  .show-on-mobile {
+    display: flex;
+  }
+
+  .sect {
+    padding: 20px 10px;
+  }
+
+  .sect img {
+    max-width: 140px;
+    margin: 0;
+  }
+
+  .bless {
+    font-size: 13px;
+    line-height: 18px;
+  }
+
+  .social-row {
+    margin-top: 14px;
+    margin-bottom: 0;
+  }
+
+  .mobile-phone {
+    justify-content: center;
+    margin: 12px 0;
+  }
+
+  .footer {
+    padding: 14px 0;
+  }
 }
